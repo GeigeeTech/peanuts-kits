@@ -29,7 +29,7 @@ shaders = "base"
 main = "8e4e0e0b4d5d763c5c18efb5a6310fe4"
 sdk = "148394139d9d26ca8afd5c9ba5d30601"
 status = "supported"
-shaders = "base"
+shaders = "base+v1.0.5"
 
 [capabilities]
 runtime_tuning = true
